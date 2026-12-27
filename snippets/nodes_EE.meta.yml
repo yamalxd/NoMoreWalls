@@ -8,12 +8,12 @@ proxies:
 - alpn:
   - h2
   - http/1.1
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   name: '🇪🇪 爱沙尼亚 | EST #1'
   network: xhttp
   port: 8443
-  server: 31.77.30.169
-  servername: ee1.relayhub.icu
+  server: 132.243.65.220
+  servername: ee3.relayhub.icu
   tls: true
   type: vless
   udp: true
