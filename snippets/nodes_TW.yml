@@ -1,5 +1,5 @@
 proxies:
-- name: 🇹🇼TW_2|1.3MB/s
+- name: 🇹🇼 🇨🇳 台湾 | TWN 3
   network: ws
   password: 9efd3f19-c7cb-4fa9-8d66-0598043597dc
   port: 443
@@ -24,3 +24,10 @@ proxies:
     headers:
       Host: zhilegelian444.bpca2026.top
     path: '%2Fimages'
+- name: '🇹🇼 🇨🇳 台湾 | TWN #2'
+  password: 9efd3f19-c7cb-4fa9-8d66-0598043597dc
+  port: 443
+  server: zhilegelian444.bpca2026.top
+  skip-cert-verify: true
+  sni: zhilegelian444.bpca2026.top
+  type: trojan

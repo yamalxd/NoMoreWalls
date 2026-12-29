@@ -21,63 +21,33 @@ proxies:
   server: 151.247.44.9
   type: ss
 - client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇭🇰HK_1|2.6MB/s
-  network: tcp
-  port: 34038
-  server: prem-n1.go-cdn.dev
-  servername: prem.pythoncdn.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
+  name: 🇭🇰HK_1|3.7MB/s
+  network: ws
+  password: 9fee1c7e-4392-4ae2-8366-32b113b80c8b
+  port: 443
+  server: hk3.wuotanz.xyz
+  skip-cert-verify: false
+  sni: hk3.wuotanz.xyz
+  type: trojan
   udp: true
-  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0495
-- name: 🇭🇰HK_2|2.1MB/s
-  password: pLBgZ2mOWDopvTI6CUWu5ZkI
-  port: 31003
-  server: 2.26.204.46
-  skip-cert-verify: true
-  type: socks5
-  username: socks
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/47.0.2526.106 Safari/537.36
+    path: ''
 - name: 🇭🇰 香港 | HKG
-  password: 05e07026-0e23-408e-bb70-aad38c6a7a66
-  port: 51305
-  server: hk.huidu51.com
+  password: 39a6a2e9-194b-44f0-ba08-b4b83b2c9024
+  port: 8445
+  server: hk2.ztjcloud.org
   skip-cert-verify: true
-  sni: huiduzl892.com
+  sni: hk2.ztjcloud.org
   type: anytls
   udp: true
-- name: 🇭🇰 香港 | HKG 3
-  password: 05e07026-0e23-408e-bb70-aad38c6a7a66
-  port: 51310
-  server: hk.huidu51.com
+- name: 🇭🇰 香港 | HKG 2
+  password: 39a6a2e9-194b-44f0-ba08-b4b83b2c9024
+  port: 8444
+  server: hk4.ztjcloud.org
   skip-cert-verify: true
-  sni: huiduzl892.com
-  type: anytls
-  udp: true
-- name: 🇭🇰 香港 | HKG 4
-  password: 05e07026-0e23-408e-bb70-aad38c6a7a66
-  port: 51306
-  server: hk.huidu51.com
-  skip-cert-verify: true
-  sni: huiduzl892.com
-  type: anytls
-  udp: true
-- name: 🇭🇰 香港 | HKG 5
-  password: 05e07026-0e23-408e-bb70-aad38c6a7a66
-  port: 51308
-  server: hk.huidu51.com
-  skip-cert-verify: true
-  sni: huiduzl892.com
-  type: anytls
-  udp: true
-- name: 🇭🇰 香港 | HKG 6
-  password: 05e07026-0e23-408e-bb70-aad38c6a7a66
-  port: 51307
-  server: hk.huidu51.com
-  skip-cert-verify: true
-  sni: huiduzl892.com
+  sni: hk4.ztjcloud.org
   type: anytls
   udp: true

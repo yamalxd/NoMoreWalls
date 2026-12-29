@@ -1,12 +1,4 @@
 proxies:
-- name: 🇸🇬SG-🚀@VPNine1
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  port: 443
-  server: 13.212.57.108
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: false
-  type: hysteria2
 - name: '🇸🇬[www.v2nodes.com] vless-SG-2... #1'
   network: ws
   port: 8080
@@ -123,20 +115,6 @@ proxies:
     headers:
       Host: jiangjc.pages.dev
     path: /
-- client-fingerprint: chrome
-  encryption: none
-  flow: xtls-rprx-vision
-  name: 🇸🇬SG_1|1.2MB/s
-  network: tcp
-  port: 34038
-  server: prem-n1.go-cdn.dev
-  servername: prem.pythoncdn.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0082
 - name: SG_speednode_0125
   port: 443
   server: 185.250.38.137
